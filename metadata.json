@@ -1,0 +1,6 @@
+{
+  "name": "Smart Basket AI",
+  "description": "Plataforma Inteligente para Descubrimiento de Patrones de Compra y Recomendaciones Comerciales mediante reglas de asociación e inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
